@@ -43,7 +43,7 @@ export default async function handler(req,res) {
       const entry=attempts.get(ip)||{count:0,until:Date.now()+60000};
       if(entry.until<Date.now()){entry.count=0;entry.until=Date.now()+60000}
       if(entry.count>=10) return send(429,{error:'Terlalu banyak percobaan.'});
-      if(!equal(b.username||'',process.env.TECH_USERNAME||'ega') || !equal(b.password||'',process.env.TECH_PASSWORD)) {
+      if(!equal(b.username||'',process.env.TECH_USERNAME||'admin') || !equal(b.password||'',process.env.TECH_PASSWORD)) {
         entry.count++;attempts.set(ip,entry);return send(401,{error:'Username atau password salah.'});
       }
       attempts.delete(ip);
