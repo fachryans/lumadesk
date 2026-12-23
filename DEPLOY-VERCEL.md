@@ -19,7 +19,7 @@ Set these as server-side variables for Production and redeploy.
 | --- | --- |
 | GOOGLE_SHEET_ID | Spreadsheet ID from its URL |
 | GOOGLE_SERVICE_ACCOUNT_JSON | Complete service account JSON, stored as a secret |
-| TECH_USERNAME | Technician login name, defaults to ega |
+| TECH_USERNAME | Technician login name, defaults to admin |
 | TECH_PASSWORD | A strong unique password |
 | SESSION_SECRET | At least 32 random characters |
 

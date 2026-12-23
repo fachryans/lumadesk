@@ -9,7 +9,7 @@ const publicDir = path.join(root, 'public');
 const dataDir = process.env.DATA_DIR ? path.resolve(process.env.DATA_DIR) : path.join(root, 'data');
 const dbFile = path.join(dataDir, 'db.json');
 const password=process.env.TECH_PASSWORD||'';
-const username=process.env.TECH_USERNAME||'ega';
+const username=process.env.TECH_USERNAME||'admin';
 if((process.env.NODE_ENV==='production'||(process.env.HOST && !['127.0.0.1','localhost','::1'].includes(process.env.HOST)))&&!password)
   throw Error('Set TECH_PASSWORD before exposing the server outside localhost.');
 const sessions=new Map(), attempts=new Map();

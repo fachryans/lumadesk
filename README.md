@@ -17,10 +17,10 @@ Untuk menguji alur, buat tiket melalui Chat dengan Teknisi di halaman report. Bu
 Secara default server hanya mendengarkan pada localhost dan menggunakan mode demo tanpa login. Untuk mengaktifkan login teknisi di PowerShell:
 
     $env:TECH_PASSWORD = 'ganti-dengan-password-kuat'
-    $env:TECH_USERNAME = 'ega'
+    $env:TECH_USERNAME = 'admin'
     npm start
 
-Username default adalah `ega`. Pada mode demo, form login menerima `ega` dan `demo123`.
+Username default adalah `admin`. Pada mode demo, form login menerima `admin` dan `demo123`.
 
 Variabel PORT mengatur port. DATA_DIR mengatur lokasi penyimpanan JSON. Data contoh dibuat saat pertama kali dijalankan di folder data. Untuk akses jaringan, gunakan HOST dan TECH_PASSWORD serta HTTPS melalui reverse proxy. Server menolak akses jaringan tanpa password. Sebelum penggunaan produksi, siapkan pengelolaan akun, cadangan, pembatasan lalu lintas, dan penyimpanan yang sesuai kebutuhan.
 
