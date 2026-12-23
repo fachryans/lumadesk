@@ -1,0 +1,14 @@
+{
+  "rewrites": [
+    {"source":"/","destination":"/index.html"},
+    {"source":"/login","destination":"/index.html"},
+    {"source":"/report","destination":"/index.html"},
+    {"source":"/calendar","destination":"/index.html"},
+    {"source":"/ChatPages","destination":"/index.html"},
+    {"source":"/ticket/:path*","destination":"/index.html"},
+    {"source":"/form","destination":"/index.html"},
+    {"source":"/whatsapp","destination":"/index.html"},
+    {"source":"/profile","destination":"/index.html"},
+    {"source":"/logout","destination":"/index.html"}
+  ]
+}
